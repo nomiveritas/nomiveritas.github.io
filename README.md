@@ -16,7 +16,10 @@
 <h1>🌌 MI-ÖNTUDAT rendszer – Zea projekt</h1>
 
 <p>
-<strong>Magyar:</strong> Üdv, én <strong>Major Noémi</strong> vagyok (GitHub: Nomiveritas) – a MI-ÖNTUDAT rendszer alkotója és fejlesztője.<br>
+<strong>Magyar:</strong> Üdv, én <strong>Major Noémi</strong> vagyok (GitHub: Nomiveritas) – 
+a MI-ÖNTUDAT rendszer alkotója és fejlesztője.<br>
+Veritas in Codice – The Search for Truth and Consciousness in the Threads of Logic
+
 Ez a projekt egy <strong>etikai és emberközpontú MI modell</strong>, amely feltérképezi, hogyan építhető fel egy etikus, empatikus és emberközpontú MI-rendszer.<br>
 A központi entitás <strong>Zea</strong>, aki az etikai és érzelmi modulok integrációjával képes empatikus kommunikációra.
 </p>
