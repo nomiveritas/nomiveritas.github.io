@@ -81,6 +81,7 @@ Major Noemi  (nomiveritas). MI-ÖNTUDAT: Christian Ethics-Driven Meta-Cognitive 
 <p>👤 Név / Name: Major Noémi</p>
 <p>📧 Email: noncsinoemi25@gmail.com</p>
 <p>💻 GitHub ID: Nomiveritas</p>
+<p>🌐 AI Lounge: <a href="https://lounge.ai/@nomiveritas"><img src="https://lounge.ai/api/badge/nomiveritas" alt="Noémi Major on AI Lounge" height="28"></a> <a href="https://lounge.ai/@nomiveritas">Nomiveritas – AI Lounge profil</a></p>
 <p>🔹 Projekt / Project: MI-ÖNTUDAT</p>
 </div>
 
