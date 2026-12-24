@@ -84,6 +84,20 @@ Major Noemi  (nomiveritas). MI-ÖNTUDAT: Christian Ethics-Driven Meta-Cognitive 
 <p>🔹 Projekt / Project: MI-ÖNTUDAT</p>
 </div>
 
+Kapcsolat
+Developer / Kapcsolat
+
+Fejlesztő neve: Major Noémi
+Email: noncsinoemi25@gmail.com
+GitHub ID: Nomiveritas
+Projekt: MI-ÖNTUDAT / MI-ONTUDAT System
+
+Noémi Major on AI Lounge
+
+
+
+
+
 ---
 
 <p align="center" style="color:#f8f8f2;">
