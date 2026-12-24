@@ -92,7 +92,7 @@ Email: noncsinoemi25@gmail.com
 GitHub ID: Nomiveritas
 Projekt: MI-ÖNTUDAT / MI-ONTUDAT System
 
-Noémi Major on AI Lounge
+
 
 
 
