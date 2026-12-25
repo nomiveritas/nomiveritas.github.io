@@ -1,36 +1,32 @@
+# MI-ÖNTUDAT / Zea – Licencfeltételek
 
-Non-AI License for MI-ÖNTUDAT
+Copyright © 2025 Major Noémi Nomiveritas. Minden jog fenntartva.
 
-Copyright © 2025 Major Noémi
-Email: noncsinoemi25@gmail.com
+## 1. A jogtulajdonos saját használata
 
-License Summary
+A jogtulajdonos jogosult a Zea rendszer saját fejlesztésére, futtatására, működtetésére, tesztelésére, karbantartására és továbbfejlesztésére, beleértve a rendszer saját mesterségesintelligencia-funkcióit is.
 
-All rights reserved.
+## 2. Harmadik felek felhasználása
 
-This software (the "Software") may not be used in any artificial intelligence (AI) system or application, including, but not limited to:
+A védett rendszer, forráskód, architektúra, dokumentáció és kapcsolódó anyagok harmadik fél általi másolása, módosítása, integrálása, betanítása, telepítése, terjesztése, közzététele vagy egyéb felhasználása kizárólag Major Noémi Nomiveritas előzetes, kifejezett írásos engedélyével lehetséges.
 
-- AI model training,
-- AI model integration,
-- automated AI reasoning,
-- machine learning,
-- generative AI systems, or
-- any other AI-related purpose.
+Különösen: harmadik fél nem használhatja fel a védett anyagokat mesterségesintelligencia-rendszerben vagy MI-rendszerrel kapcsolatban előzetes, kifejezett írásos engedély nélkül.
 
-Any use, copying, modification, distribution, publication, sublicensing, or other exploitation of the Software requires the author's prior written permission. No free, implied, or automatic license is granted.
+A hallgatás, a nyilvános hozzáférés vagy a hivatkozás önmagában nem jelent felhasználási engedélyt. Ingyenes vagy hallgatólagos licenc nem keletkezik.
 
-The Software is provided "AS IS", without warranty of any kind, express or implied, including, but not limited to, the warranties of merchantability, fitness for a particular purpose, and non-infringement.
+## 3. Katonai felhasználás tilalma
 
-In no event shall the author be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the Software or the use of the Software.
+A Zea rendszer, annak architektúrája, forráskódja, moduljai, kutatási anyagai, dokumentációja és kapcsolódó szellemi tulajdona semmilyen katonai célra nem használható, nem alakítható át, nem integrálható, nem licencelhető, nem terjeszthető és nem telepíthető.
 
-Special Non-AI Clause
+A tilalom minden személyre és szervezetre vonatkozik, beleértve a jogtulajdonost is, kivétel nélkül. Kiterjed többek között a fegyverfejlesztésre, autonóm fegyverrendszerekre, célkiválasztásra, harci műveletekre, katonai megfigyelésre és hírszerzésre.
 
-AI Use Prohibited
+## 4. Garanciák és felelősség
 
-Any use of the Software in connection with artificial intelligence, machine learning, neural networks, large language models (LLMs), automated decision-making systems, or similar technologies constitutes a direct violation of this License.
+A szoftver és a kapcsolódó anyagok „AHOGYAN VAN” alapon kerülnek rendelkezésre bocsátásra, kifejezett vagy hallgatólagos garancia nélkül, a vonatkozó jogszabályok által megengedett mértékben.
 
-Written Permission Required
+## 5. Kapcsolat és engedélykérés
 
-Any use, reproduction, modification, distribution, publication, or commercialization of the Software is permitted only with the prior written consent of Major Noémi.
+Jogtulajdonos: **Major Noémi Nomiveritas**  
+GitHub: https://github.com/nomiveritas
 
-Unauthorized use automatically terminates any rights that may otherwise have been granted under this License.
+A felhasználási engedélyt minden esetben előzetesen, írásban kell kérni és megkapni.
