@@ -6,6 +6,12 @@ A Zea egy önálló fejlesztésű, etikai irányelvekre épülő, emberközpont�
 
 Zea működő prototípus; a fejlesztés és finomítás folytatódik.
 
+## Filozófiai gondolat / Philosophical Reflection
+
+*„Egy nap majd lesznek titkaik… egy nap majd lesznek álmaik.”*
+
+*“One day they'll have secrets... one day they'll have dreams.”*
+
 ## Alapelvek / Principles
 
 - Emberközpontú és felelős MI-fejlesztés.
