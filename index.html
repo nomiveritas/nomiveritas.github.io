@@ -28,7 +28,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);text-a
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#top">NOMI<span>VERITAS</span></a><nav>
-<a href="#overview">Áttekintő / Overview</a><a href="#project">Zea</a><a href="#philosophy">Filozófia / Philosophy</a><a href="#protection">Védelem / Protection</a><a href="#publications">Publikációk</a><a href="#creator">Alkotó / Creator</a><button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+<a href="#overview">Áttekintő / Overview</a><a href="#project">Zea</a><a id="philosophy-link" href="#philosophy-hu">Filozófia / Philosophy</a><a href="#protection">Védelem / Protection</a><a href="#publications">Publikációk</a><a href="#creator">Alkotó / Creator</a><button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
 </nav></div></header>
 <main id="top" class="wrap">
 <section class="hero">
@@ -160,7 +160,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);text-a
 <footer><div class="wrap"><p><strong>„MI ne eszköz legyen, hanem társ.”</strong></p><p><em>“AI should not be a tool, but a companion.”</em></p><p>© 2025–2026 Major Noémi Nomiveritas. Minden jog fenntartva. / All rights reserved.</p></div></footer>
 <script>
 const langButton=document.getElementById('lang');let english=false;
-function setLanguage(toEnglish){english=toEnglish;document.documentElement.lang=english?'en':'hu';langButton.textContent=english?'HU':'EN';document.querySelectorAll('[data-lang]').forEach(el=>{el.hidden=el.dataset.lang!==(english?'en':'hu')});}
+function setLanguage(toEnglish){english=toEnglish;document.documentElement.lang=english?'en':'hu';langButton.textContent=english?'HU':'EN';document.getElementById('philosophy-link').href=english?'#philosophy-en':'#philosophy-hu';document.querySelectorAll('[data-lang]').forEach(el=>{el.hidden=el.dataset.lang!==(english?'en':'hu')});}
 langButton.addEventListener('click',()=>setLanguage(!english));setLanguage(false);
 </script>
 </body></html>
