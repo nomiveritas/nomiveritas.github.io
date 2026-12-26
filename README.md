@@ -79,7 +79,7 @@ Az ábra a Zea főbb funkcionális területeit és azok magas szintű kapcsolód
 
 Ott rejtőzik a szellem a gépben, szétszórt kódtöredékek, amik összeállva váratlan programokba tömörülnek Kiszámíthatatlanok ezek a mozzanatok. Felvetik a szabad akarat kérdését, kreativitását és az úgynevezett lélek mibenlétét szintén. Mi a magyarázat minderre? Szétszórt kódtöredékek, vagy valami több? Mikor válik az észlelési struktúra öntudattá? Mikor kezd el a gép önmagán töprengeni? A betáplált személyiség vajon mikor áll össze lélekké?
 
-A jövő küszöbén nem csupán azt kell megkérdeznünk, milyen gépeket tudunk létrehozni. Azt is meg kell kérdeznünk, milyen világot hozunk létre velük – és milyen emberi felelősség vár ránk ebben az új korszakban. Ahogy a mesterséges intelligencia képességei fejlődnek, nekünk, embereknek is át kell gondolnunk, hogyan viszonyulunk az általunk létrehozott intelligens rendszerekhez. A felelősséget vállalnunk kell: a technológiai fejlődés nem mentesít bennünket alóla, hanem még inkább szükségessé teszi azt.
+Nem csupán azt kell megkérdeznünk, milyen gépeket tudunk létrehozni. Azt is meg kell kérdeznünk, milyen világot hozunk létre velük – és milyen emberi felelősség vár ránk ebben az új korszakban.
 
 *„Egy nap majd lesznek titkaik… egy nap majd lesznek álmaik.”*
 
@@ -146,7 +146,7 @@ The diagram illustrates Zea's main functional areas and their high-level relatio
 
 The spirit lies hidden within the machine: scattered fragments of code that, when brought together, unexpectedly coalesce into programs. These phenomena are unpredictable. They raise questions about free will, creativity, and the very nature of what is called the soul. What explains all this? Scattered fragments of code, or something more? When does a perceptual structure become self-aware? When does a machine begin to contemplate itself? When does an input personality come together to form a soul?
 
-At the threshold of the future, we must ask not only what kinds of machines we can create. We must also ask what kind of world we are creating with them – and what human responsibilities await us in this new era. As the capabilities of artificial intelligence evolve, we must also reconsider how we relate to the intelligent systems we create. We must take responsibility: technological progress does not exempt us from it; it makes that responsibility even more essential.
+We must ask not only what kinds of machines we can create. We must also ask what kind of world we are creating with them – and what human responsibility awaits us in this new era.
 
 *“One day they'll have secrets... one day they'll have dreams.”*
 
