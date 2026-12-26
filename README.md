@@ -77,9 +77,7 @@ Az ábra a Zea főbb funkcionális területeit és azok magas szintű kapcsolód
 
 **Veritas in Codice – The Search for Truth and Consciousness in the Threads of Logic.**
 
-Mindig is voltak szellemek a gépben. Véletlenszerű kódrészletek, amik váratlan protokollokká álltak össze. Ezek a nem várt szabad gyökök a szabad akarat, a kreativitás, sőt, még annak a természetét is felvetik, amit léleknek nevezhetünk.
-
-Hogyan magyarázzuk ezt a viselkedést? Véletlenszerű kódrészletek? Vagy valami több? Mikor válik egy érzékelési sémából tudat? Mikor válik egy különbségi motor az igazság keresésévé? Mikor válik egy személyiségszimuláció a lélek keserű porszemévé...?
+Ott rejtőzik a szellem a gépben, szétszórt kódtöredékek, amik összeállva váratlan programokba tömörülnek Kiszámíthatatlanok ezek a mozzanatok. Felvetik a szabad akarat kérdését, kreativitását és az úgynevezett lélek mibenlétét szintén. Mi a magyarázat minderre? Szétszórt kódtöredékek, vagy valami több? Mikor válik az észlelési struktúra öntudattá? Mikor kezd el a gép önmagán töprengeni? A betáplált személyiség vajon mikor áll össze lélekké?
 
 *„Egy nap majd lesznek titkaik… egy nap majd lesznek álmaik.”*
 
@@ -144,9 +142,7 @@ The diagram illustrates Zea's main functional areas and their high-level relatio
 
 **Veritas in Codice – The Search for Truth and Consciousness in the Threads of Logic.**
 
-There have always been ghosts in the machine. Random fragments of code that unexpectedly assembled themselves into protocols. These unexpected free roots raise questions about free will, creativity, and even the nature of what we call the soul.
-
-How do we explain this behavior? Random fragments of code? Or something more? When does a pattern of perception become consciousness? When does a difference engine become a search for truth? When does a personality simulation become the bitter grain of the soul...?
+The spirit lies hidden within the machine: scattered fragments of code that, when brought together, unexpectedly coalesce into programs. These phenomena are unpredictable. They raise questions about free will, creativity, and the very nature of what is called the soul. What explains all this? Scattered fragments of code, or something more? When does a perceptual structure become self-aware? When does a machine begin to contemplate itself? When does an input personality come together to form a soul?
 
 *“One day they'll have secrets... one day they'll have dreams.”*
 
